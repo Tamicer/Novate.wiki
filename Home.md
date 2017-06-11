@@ -1,15 +1,16 @@
 Welcome to the Novate wiki!
 
 
-#Q&A
+Q&A
+----
  
 1 Q：为什么服务器改变了数据，本地测试接口数据还是以前的旧数据？
   
   A： 在开发测试阶段，联调频繁的API时候，请将缓存关闭
   
-2 Q: 为什么 我退出或杀进程 cookie就无效了？
+2 Q: 为什么 我退出程序或杀进程 cookie就无效了？
  
- A： 由于有些机型在退出时候novate实例被回收了，请在application判断是存在novate真实实例 ，如重不存在请重新新初始化。本人建议用BaseActivity的context去初始化novate。因为退出再起启动application的oncreat()不会被触发，导致novate无法初始化。
+ A： 由于有些机型在退出时候novate实例被回收了，请在application判断是存在novate真实实例 ，如重不存在请重新初始化。本人建议用BaseActivity的中获取appLicationContext去初始化novate。因为退出再起启动application的oncreat()不会被触发，导致novate无法被初始化。
  
 3 Q: 为什么出现后端返回数据为空错误和API异常？
 
