@@ -29,3 +29,17 @@ Q&A
   
 **6. Q:我不想用Novate默认的错误码，怎么办？**
   A:请将你业务工程下的Assets中修改config.json文件中`error`加入自己的结果码和msg信息。
+
+**6. Q:为什么下载文件无法下载 指定自己路径失败？**
+
+  A 请确保权限声明
+
+`<uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />`
+
+
+    
