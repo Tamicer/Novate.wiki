@@ -1,6 +1,11 @@
 Welcome to the Novate wiki!
+![](http://upload-images.jianshu.io/upload_images/2022038-6a900d93d8acb091.jpg)
 
-# Novate的改进
+ 基于Retrofit和RxJava封装的链式网络库, 支持okhttp的调用分格，又兼容Retrofit注入方式，并支持RxJava调用的链式操作，
+ 不仅支持开发者自己扩展，还沿用Okhttp的高效的网络加载！最重要的novate自带的异常驱动机制，帮开发者解决了绝大部分的异常
+ 错误处理，减少API或者业务代码出错的导致崩溃概率。
+
+# Novate：
 
  - 优化设计：加入基础API，减少Api冗余
  - 强大的缓存模式： 支持离线缓存， 无网络智能加载缓存，可配置是否需要缓存
