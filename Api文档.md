@@ -185,9 +185,9 @@
 
 }
 
-#普通API， 以不建议使用
+# 普通API， 以不建议使用
 
-# GET
+## GET
 
 ```
         
@@ -198,7 +198,7 @@
         });
         
  ```       
-# POST        
+## POST        
         
   ```     
         novate.executePost("pathUrl", parameters（k-v）, new Novate.ResponseCallBack<NovateResponse<MyModel>>() {
@@ -209,7 +209,7 @@
         
 ```
         
-# BODY
+## BODY
 
 
 ```
@@ -226,7 +226,7 @@
         });
 ```
 
-# FORM
+## FORM
 
 ```
 
@@ -244,7 +244,7 @@
         
  ```       
 
-# JSON #
+## JSON
         
         
           novate.json(url, jsonString, new BaseSubscriber<ResponseBody>() {
