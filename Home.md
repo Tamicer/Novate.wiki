@@ -14,3 +14,31 @@ Welcome to the Novate wiki!
  - 悠雅方便：支持统一请求访问网络的流程控制，以方便帮你完美加入Processbar进度。
  - RxJava结合： 结合RxJava，线程智能控制.
  - 兼容retrofitAPI，兼容okhttp API
+
+
+## 初始化：
+
+**基础：**
+    Novate novate = new Novate.Builder(this)
+            .baseUrl(baseUrl)
+            .build();
+  
+ 
+**更多**：
+
+         novate = new Novate.Builder(this)
+                .addHeader(headers) //添加公共请求头
+                .addParameters(parameters)//公共参数
+                .connectTimeout(10)  //连接时间 可以忽略
+                .addCookie(false)  //是否同步cooike 默认不同步
+                .addCache(true)  //是否缓存 默认缓存
+                .addCache(cache, cacheTime)   //自定义缓存
+                .baseUrl("Url") //base URL
+                .addLog(true) //是否开启log
+                .cookieManager(new NovateCookieManager()) // 自定义cooike，可以忽略
+                .addInterceptor() // 自定义Interceptor
+                .addNetworkInterceptor() // 自定义NetworkInterceptor
+                .proxy(proxy) //代理
+                .client(client)  //clent 默认不需要
+                .build(); 
+                
