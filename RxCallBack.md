@@ -86,7 +86,7 @@ RxCallBack负责所有请求的数据流程工作，主要以下接口：
         
     }
 
-业务主要选择性的使用 onStart(), onProgress(),onNext(),onError(),onCompleted(),onCancel();
+业务主要选择性的使用 `onStart(), onProgress(),onNext(),onError(),onCompleted(),onCancel()`;
 
 ## 子类主要有：
 
@@ -103,7 +103,7 @@ RxCallBack负责所有请求的数据流程工作，主要以下接口：
 
 **举个列子**
 
-以RxStringCallback举列：
+以**RxStringCallback**举列：
 
  novate.rxUploadWithBody(url, new File(mPath), new RxStringCallback() {
 
