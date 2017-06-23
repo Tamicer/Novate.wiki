@@ -4,8 +4,10 @@
 
 **包含RxGer, RxPost, RxDelete,RxPut, RxBody,RxFrom, RxUpLoad,RxDownLoad,**
 
+使用之前请阅读[RxCallBack](https://github.com/Tamicer/Novate/wiki/RxCallBack)的介绍。
+
 ## RxGet
-多种方式供你选择， 返回数据类型 参考请看[RxCallBack](https://github.com/Tamicer/Novate/wiki/RxCallBack)的用法。
+多种方式供你选择， 返回数据类型 ，参考请看[RxCallBack](https://github.com/Tamicer/Novate/wiki/RxCallBack)的解释。
 ***
 
 
