@@ -1,6 +1,6 @@
 # RxAPi
 
-##RxGet
+## RxGet
 多种方式供你选择
 
 
