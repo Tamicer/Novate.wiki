@@ -1,4 +1,4 @@
-#RxCallBack介绍
+# RxCallBack介绍
 
 RxCallBack负责所有请求的数据流程工作，主要以下接口：
 
@@ -88,7 +88,7 @@ RxCallBack负责所有请求的数据流程工作，主要以下接口：
 
 业务主要选择性的使用 onStart(), onProgress(),onNext(),onError(),onCompleted(),onCancel();
 
-##子类主要有：
+## 子类主要有：
 
 
 * RxStringCallback  返回字符串
@@ -150,4 +150,4 @@ RxCallBack负责所有请求的数据流程工作，主要以下接口：
 
 ## 用法
 
-请参考：API文档
+请参考：[api文档](https://github.com/Tamicer/Novate/wiki/Api%E6%96%87%E6%A1%A3)
