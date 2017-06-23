@@ -19,9 +19,10 @@ Welcome to the Novate wiki!
 ## 初始化：
 
 **基础：**
-    Novate novate = new Novate.Builder(this)
-            .baseUrl(baseUrl)
-            .build();
+   
+` Novate novate = new Novate.Builder(this)`
+            `.baseUrl(baseUrl)`
+            `.build();`
   
  
 **更多**：
