@@ -184,3 +184,77 @@
     });
 
 }
+
+#普通API， 以不建议使用
+
+# GET
+
+```
+        
+        novate.executeGet("pathUrl", parameters（k-v）, new Novate.ResponseCallBack<NovateResponse<MyModel>>() {
+        
+            .....
+        
+        });
+        
+ ```       
+# POST        
+        
+  ```     
+        novate.executePost("pathUrl", parameters（k-v）, new Novate.ResponseCallBack<NovateResponse<MyModel>>() {
+        
+           .............
+        
+        });
+        
+```
+        
+# BODY
+
+
+```
+     novate.body(url, Object, new BaseSubscriber<ResponseBody>() {
+            @Override
+            public void onError(Throwable e) {
+
+            }
+
+            @Override
+            public void onNext(ResponseBody responseBody) {
+
+            }
+        });
+```
+
+# FORM
+
+```
+
+        novate.form(url, new HashMap<K-V>(), new BaseSubscriber<ResponseBody>() {
+            @Override
+            public void onError(Throwable e) {
+
+            }
+
+            @Override
+            public void onNext(ResponseBody responseBody) {
+
+            }
+        });
+        
+ ```       
+
+# JSON #
+        
+        
+          novate.json(url, jsonString, new BaseSubscriber<ResponseBody>() {
+            @Override
+            public void onError(Throwable e) {
+                
+            }
+
+            @Override
+            public void onNext(ResponseBody responseBody) {
+
+            }
+        });        
