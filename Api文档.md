@@ -1,7 +1,9 @@
 # RxAPi
 
 ## RxGet
-多种方式供你选择， 返回数据类型请看RxCallBack
+多种方式供你选择， 返回数据类型 参考请看[RxCallBack](https://github.com/Tamicer/Novate/wiki/RxCallBack)的用法。
+***
+
 
 
 **返回String**
