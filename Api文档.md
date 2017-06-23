@@ -1,7 +1,7 @@
 # RxAPi
 
 ## RxGet
-多种方式供你选择
+多种方式供你选择， 返回数据类型请看RxCallBack
 
 
 **返回String**
