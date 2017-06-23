@@ -1,6 +1,6 @@
 Welcome to the Novate wiki!
 
-#Novate的改进
+# Novate的改进
 
  - 优化设计：加入基础API，减少Api冗余
  - 强大的缓存模式： 支持离线缓存， 无网络智能加载缓存，可配置是否需要缓存
