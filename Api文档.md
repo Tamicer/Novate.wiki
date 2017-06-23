@@ -135,55 +135,16 @@
 
         });
 
-## rxUploadWithBody
-
-以Body方式post数据，可以上报文件，图片等。
-
-   String mPath = uploadPath; //"you File path ";
-    String url = "http://workflow.tjcclz.com/GWWorkPlatform/NoticeServlet?GWType=wifiUploadFile";
-
-    novate.rxUploadWithBody(url, new File(mPath), new RxStringCallback() {
-
-        @Override
-        public void onProgress(Object tag, float progress, long downloaded, long total) {
-            super.onProgress(tag, progress, downloaded, total);
-            LogWraper.d("uplaod", "tag:" + tag.toString() + "progress:"+ progress);
-            updateProgressDialog((int) progress);
-
-        }
-
-        @Override
-        public void onStart(Object tag) {
-            super.onStart(tag);
-            showPressDialog();
-        }
-
-        @Override
-        public void onNext(Object tag, String response) {
-            LogWraper.d("novate", response);
-            Toast.makeText(ExempleActivity.this, "成功", Toast.LENGTH_SHORT).show();
-        }
-
-        @Override
-        public void onError(Object tag, Throwable e) {
-            Toast.makeText(ExempleActivity.this, e.getMessage(), Toast.LENGTH_SHORT).show();
-
-        }
-
-        @Override
-        public void onCancel(Object tag, Throwable e) {
+## RxUpLoad
 
 
-        }
 
-        @Override
-        public void onCompleted(Object tag) {
+以Body方式post数据，可以上报载文件，图片，多媒体文件等。
+请查看：[怎么用Novate上传文件](https://github.com/Tamicer/Novate/wiki/%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6)
 
-            dismissProgressDialog();
-        }
-    });
-
-}
+## RxDownLoad
+以get方式下载数据，可以下载文件，图片，多媒体文件。
+请查看：[怎么用Novate上传文件](https://github.com/Tamicer/Novate/wiki/%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6)  
 
 # 普通API， 以不建议使用
 
