@@ -50,13 +50,27 @@
 **返回List**
 
 
-     novate.rxGet("path or url", parameters, new RxListCallback<List<ResultModel>>() {
+      //简单数组
+        new Novate.Builder(this)
+                .baseUrl("http://xxx.com/")
+                .build()
+                .rxGet("service/getList", parameters, new RxListCallback<List<MusicBookCategory>>() {
+                    @Override
+                    public void onNext(Object tag, int code, String message, List<MusicBookCategory> response) {
+                        Toast.makeText(RequstActivity.this, response.size() + "" + ":" + response.get(0).toString(), Toast.LENGTH_SHORT).show();
+                    }
 
 
-           ....
+                    @Override
+                    public void onError(Object tag, Throwable e) {
+                        Toast.makeText(RequstActivity.this, e.getMessage(), Toast.LENGTH_SHORT).show();
+                    }
 
-        });
+                    @Override
+                    public void onCancel(Object tag, Throwable e) {
 
+                    }
+                });
 
 **返回File**
 
