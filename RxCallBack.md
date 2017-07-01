@@ -104,9 +104,12 @@ RxCallBack负责所有请求的数据流的处理工作，方便上层开发者�
 
 **举个列子**
 
-以**RxStringCallback**举列：
+当上传文件时候，想要把后端返回的数据解析成了Strng,就可以选择StringCallback。
 
- novate.rxUploadWithBody(url, new File(mPath), new RxStringCallback() {
+**RxStringCallback**举列：
+
+
+       novate.rxUploadWithBody(url, new File(mPath), new RxStringCallback() {
 
             @Override
             public void onProgress(Object tag, float progress, long downloaded, long total) {
