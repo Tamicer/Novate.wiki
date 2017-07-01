@@ -2,15 +2,15 @@
 
 主要处理请求的API,
 
-**包含RxGer, RxPost, RxDelete,RxPut, RxBody,RxFrom, RxUpLoad,RxDownLoad,**
+**包含RxGet, RxPost, RxDelete,RxPut, RxBody,RxFrom, RxUpLoad,RxDownLoad**.
 
-使用之前请阅读[RxCallBack](https://github.com/Tamicer/Novate/wiki/RxCallBack)的介绍。
+使用基本APi之前 请阅读对[RxCallBack](https://github.com/Tamicer/Novate/wiki/RxCallBack)的介绍。
 
 ## RxGet
-多种方式供你选择， 返回数据类型 ，参考请看[RxCallBack](https://github.com/Tamicer/Novate/wiki/RxCallBack)的解释。
+进行get方式的请求调用，多种返回结果的方式供你选择，返回不同的数据类型参考请看[RxCallBack](https://github.com/Tamicer/Novate/wiki/RxCallBack)的介绍。
 ***
 
-
+###基础使用：
 
 **返回String**
 
@@ -58,20 +58,19 @@
 **返回List**
 
 
-      //简单数组
         new Novate.Builder(this)
                 .baseUrl("http://xxx.com/")
                 .build()
                 .rxGet("service/getList", parameters, new RxListCallback<List<MusicBookCategory>>() {
                     @Override
                     public void onNext(Object tag, int code, String message, List<MusicBookCategory> response) {
-                        Toast.makeText(RequstActivity.this, response.size() + "" + ":" + response.get(0).toString(), Toast.LENGTH_SHORT).show();
+                       
                     }
 
 
                     @Override
                     public void onError(Object tag, Throwable e) {
-                        Toast.makeText(RequstActivity.this, e.getMessage(), Toast.LENGTH_SHORT).show();
+                        
                     }
 
                     @Override
@@ -92,7 +91,7 @@
 
 ## RxPost：
 
-
+进行Post方式的请求调用
 
 **返回String**
 
@@ -138,7 +137,6 @@
 ## RxUpLoad
 
 
-
 以Body方式post数据，可以上报载文件，图片，多媒体文件等。
 请查看：[怎么用Novate上传文件](https://github.com/Tamicer/Novate/wiki/%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6)
 
@@ -146,12 +144,13 @@
 以get方式下载数据，可以下载文件，图片，多媒体文件。
 请查看：[怎么用Novate下载文件](https://github.com/Tamicer/Novate/wiki/%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6)  
 
-# 普通API， 以不建议使用
+# 普通API， 
+
+兼容1.3.3版本以下，以上不建议使用。
 
 ## GET
 
 ```
-        
         novate.executeGet("pathUrl", parameters（k-v）, new Novate.ResponseCallBack<NovateResponse<MyModel>>() {
         
             .....
@@ -172,7 +171,6 @@
         
 ## BODY
 
-
 ```
      novate.body(url, Object, new BaseSubscriber<ResponseBody>() {
             @Override
@@ -190,7 +188,6 @@
 ## FORM
 
 ```
-
         novate.form(url, new HashMap<K-V>(), new BaseSubscriber<ResponseBody>() {
             @Override
             public void onError(Throwable e) {
@@ -207,8 +204,8 @@
 
 ## JSON
         
-        
-          novate.json(url, jsonString, new BaseSubscriber<ResponseBody>() {
+ 
+        novate.json(url, jsonString, new BaseSubscriber<ResponseBody>() {
             @Override
             public void onError(Throwable e) {
                 
