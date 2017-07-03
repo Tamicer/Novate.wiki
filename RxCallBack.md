@@ -1,6 +1,7 @@
 # RxCallBack介绍
 
 RxCallBack负责所有请求的数据流的处理工作，方便上层开发者进行业务调度。
+
 **主要以下接口：**
 
 
@@ -17,36 +18,27 @@ RxCallBack负责所有请求的数据流的处理工作，方便上层开发者�
     /**
      * UI Thread
      *
-     * @param
+
      */
     public void onCompleted(Object tag) {
     }
 
     /**
      * UI Thread
-     *
-     * @param progress
+
      */
     public void onProgress(Object tag, float progress, long transfered, long total) {
     }
 
     /**
      * UI Thread
-     * @param tag
-     * @param progress
-     * @param speed
-     * @param transfered
-     * @param total
+
      */
     public void onProgress(Object tag, int progress, long speed, long transfered, long total) {
     }
 
     /**
-     * 子类可以复写 默认不做后端数据校验 子类指定规则
-     * if you parse reponse code in onHandleResponse, you should make this method return true.
-     *
-     * @param responseBody
-     * @return
+     * 子类可以复写 默认不做后端数据校验 子类指定自己的校验规则
      */
     public boolean isReponseOk(Object tag, ResponseBody responseBody) {
         return true;
