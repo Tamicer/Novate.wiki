@@ -79,7 +79,15 @@ RxCallBack负责所有请求的数据流的处理工作，方便上层开发者�
         
     }
 
-业务主要选择性的使用 `onStart(), onProgress(),onNext(),onError(),onCompleted(),onCancel()`;
+业务主要选择性的使用 `onStart(), onProgress(),onNext(),onError(),onCompleted(), onCancel()`;
+
+- onStart() 请求开始调用
+- onNext() 处理请求成功回调
+- onCompleted() 请求结束回调
+- onProgress() 请求进度
+- onCancel()  请求取消时回调
+- onError() 请求失败回调
+
 
 ## 子类主要有：
 
