@@ -10,7 +10,7 @@
 进行get方式的请求调用，多种返回结果的方式供你选择，返回不同的数据类型参考请看[RxCallBack](https://github.com/Tamicer/Novate/wiki/RxCallBack)的介绍。
 ***
 
-###基础使用：
+### 基础使用：
 
 **返回String**
 
