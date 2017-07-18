@@ -1,8 +1,15 @@
+
+# 信任所有Https
+
+
+`skipSSLSocketFactory(true)`
+
+
 # 支持Https
 
 如何快速支持Https
 ## 单个addSSLSocketFactory
-`novate.addSSLSocketFactory(NovateHttpsFactroy.creatSSLSocketFactory(getApplicationContext(), "test.cer"));`
+`novate.addSSLSocketFactory(NovateHttpsFactroy.creatSSLSocketFactory(getApplicationContext(), "file.cer"));`
 
 test.cer放在assert文件夹下面。
 
