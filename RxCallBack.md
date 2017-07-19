@@ -116,7 +116,7 @@ public boolean isReponseOk(Object tag, ResponseBody responseBody) {
 * RxListCallback    返回集合javabean
 * RxGenericsCallback  返回泛型
 * RxFileCallBack      返回文件
-* RxDownCallback      可以自定义处理返回的数据
+* RxDownCallback      下载回调，可以进行一些下载高级操作
 * RxBitmapCallback   返回BitMap
 
  
