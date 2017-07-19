@@ -132,12 +132,14 @@
 ## RxUpLoad
 
 
-以Body方式post数据，可以上报载文件，图片，多媒体文件等。
-请查看：[怎么用Novate上传文件](https://github.com/Tamicer/Novate/wiki/%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6)
+以Body方式post数据，可以上传文件，图片，多媒体文件等。
+
+请看：[怎么用Novate上传文件](https://github.com/Tamicer/Novate/wiki/%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6)
 
 ## RxDownLoad
-以get方式下载数据，可以下载文件，图片，多媒体文件。
-请查看：[怎么用Novate下载文件](https://github.com/Tamicer/Novate/wiki/%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6)  
+以get方式下载数据，可以下载文件，图片，多媒体文件等。
+
+请看：[怎么用Novate下载文件](https://github.com/Tamicer/Novate/wiki/%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6)  
 
 # 普通API， 
 
