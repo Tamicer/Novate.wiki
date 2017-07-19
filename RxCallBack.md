@@ -133,8 +133,6 @@ public boolean isReponseOk(Object tag, ResponseBody responseBody) {
             @Override
             public void onProgress(Object tag, float progress, long downloaded, long total) {
                 super.onProgress(tag, progress, downloaded, total);
-                LogWraper.d("uplaod", "tag:" + tag.toString() + "progress:"+ progress);
-                updateProgressDialog((int) progress);
 
             }
         
@@ -143,18 +141,15 @@ public boolean isReponseOk(Object tag, ResponseBody responseBody) {
             @Override
             public void onStart(Object tag) {
                 super.onStart(tag);
-                showPressDialog();
             }
 
             @Override
             public void onNext(Object tag, String response) {
-                LogWraper.d("novate", response);
-                Toast.makeText(ExempleActivity.this, "成功", Toast.LENGTH_SHORT).show();
+
             }
 
             @Override
             public void onError(Object tag, Throwable e) {
-                Toast.makeText(ExempleActivity.this, e.getMessage(), Toast.LENGTH_SHORT).show();
 
             }
 
@@ -167,7 +162,6 @@ public boolean isReponseOk(Object tag, ResponseBody responseBody) {
             @Override
             public void onCompleted(Object tag) {
 
-                dismissProgressDialog();
             }
         });
 
