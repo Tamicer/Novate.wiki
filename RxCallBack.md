@@ -80,9 +80,24 @@ RxCallBack负责所有请求的数据流的处理后继工作，方便上层开�
     }
 
 
+**修改**
+
+如果想修改返回数据走成功回调流程，实际上也提供了动态化的方案, 上层的callback可以实现需要的rxcallback进行以下方式：
+
+```
+/**
+ * 子类可以复写 默认不做对后端的数据校验 子类指定自己的校验规则
+ */
+public boolean isReponseOk(Object tag, ResponseBody responseBody) {
+     //对原始数据处理 是否视为成功
+     ......
+    return 你的判断;
+}
+```
+
 **业务实现**
 
-业务调用主要选择性的实现 `onStart(), onProgress(),onNext(),onError(),onCompleted(), onCancel()`接口回调;
+业务调用主要选择性的实现 `onStart(), onProgress(), onNext(),onError(),onCompleted(), onCancel()`接口回调;
 
 - onStart() 请求开始调用
 - onNext() 处理请求成功回调
@@ -122,6 +137,8 @@ RxCallBack负责所有请求的数据流的处理后继工作，方便上层开�
                 updateProgressDialog((int) progress);
 
             }
+        
+             
 
             @Override
             public void onStart(Object tag) {
