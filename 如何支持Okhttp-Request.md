@@ -8,9 +8,7 @@
                         .url("you url")
                         .build();
 
-        OkHttpClient client = new OkHttpClient();
-        final Call call = client.newCall(request);
-        call.enqueue(new RxStringCallback() {
+        novate.execute(request, new RxStringCallback() {
 
             @Override
             public void onError(Object tag, Throwable e) {
@@ -23,6 +21,5 @@
 
             @Override
             public void onNext(Object tag, String response) {
-
             }
         });
