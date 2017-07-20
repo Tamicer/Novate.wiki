@@ -2,7 +2,7 @@
 
 RxCallBack负责所有请求的数据流的处理后继工作，方便上层开发者进行业务调度。
 
-**主要以下接口：**
+**主要有以下接口：**
 
 
 
@@ -12,16 +12,14 @@ RxCallBack负责所有请求的数据流的处理后继工作，方便上层开�
      * UI Thread
      *
      */
-    public void onStart(Object tag) {
-    }
+    public void onStart(Object tag) {}
 
     /**
      * UI Thread
      *
 
      */
-    public void onCompleted(Object tag) {
-    }
+    public void onCompleted(Object tag) {}
 
     /**
      * UI Thread
@@ -59,34 +57,29 @@ RxCallBack负责所有请求的数据流的处理后继工作，方便上层开�
 
     /**
      * Thread Pool Thread
-     * @param tag
-     * @param e
      */
     public abstract void onError(Object tag, Throwable e);
 
     public abstract void onCancel(Object tag, Throwable e);
+
     /**
      * Thread Pool Thread
-     *
-     * @param response
      */
     public abstract void onNext(Object tag, Call call, T response);
 
     /**
-     * Onrelease 子类可以复写
+     * Release
      */
-    public void onRelease() {
-        
-    }
+    public void onRelease() {}
 
 
 **修改**
 
-如果想修改返回数据走成功回调流程，实际上也提供了动态化的方案, 上层的callback可以实现需要的rxcallback进行以下方式：
+如果想修改返回的数据走成功回调流程的逻辑，novate实际上也提供了动态化的方案, 上层的callback可以实现需要的rxcallback进行实现以下方式：
 
 ```
 /**
- * 子类可以复写 默认不做对后端的数据校验 子类指定自己的校验规则
+ * 子类可以复写 默认不做对后端的数据校验，子类指定自己的校验规则。
  */
 public boolean isReponseOk(Object tag, ResponseBody responseBody) {
      //对原始数据处理 是否视为成功
