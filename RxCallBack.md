@@ -90,7 +90,7 @@ public boolean isReponseOk(Object tag, ResponseBody responseBody) {
 
 **业务实现**
 
-业务调用主要选择性的实现 `onStart(), onProgress(), onNext(),onError(),onCompleted(), onCancel()`接口回调;
+业务调用主要选择性的实现 `onStart(), onProgress(), onNext(), onError(), onCompleted(),  onCancel()` 回调函数;
 
 - onStart() 请求开始调用
 - onNext() 处理请求成功回调
